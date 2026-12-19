@@ -1,13 +1,27 @@
 # Bellas Dental
 
-Projeto web desenvolvido pela Bacuri Digital.
+Site institucional de clínica odontológica com páginas de serviços, apresentação e contato.
 
-Site: https://bellasdental.bacuridigital.com
+**Desenvolvimento:** Bacuri Digital — Iuri Abreu Garcia.
 
-## Importacao
+**Endereço cadastrado:** [https://bellasdental.bacuridigital.com](https://bellasdental.bacuridigital.com)
 
-Importacao parcial do codigo-fonte selecionado.
+## Tecnologias
 
-Dados pessoais, credenciais e componentes privados nao devem integrar este repositorio.
+PHP, HTML, CSS, JavaScript e Bootstrap.
 
-A instalacao completa requer revisao.
+## Estrutura publicada
+
+- `index.php` — página principal.
+- `about.html`, `services.html` e `contact.html` — páginas complementares.
+- `css/`, `js/`, `fonts/` e `owl_carousel/` — componentes visuais e bibliotecas incluídas na importação.
+
+## Escopo e execução
+
+Importação parcial do código selecionado. Não inclui necessariamente todos os recursos gráficos, dependências ou componentes usados em produção. Credenciais reais, informações de clientes e dados privados devem permanecer fora do Git.
+
+Para avaliar o projeto localmente, utilize um servidor compatível com a tecnologia indicada. Revise os recursos ausentes e as configurações antes de qualquer implantação. A execução integral e a equivalência com o site em produção não foram validadas.
+
+## Portfólio
+
+[Catálogo Bacuri Digital](https://github.com/domgaga79/bacuri-sistemas) · [Perfil do desenvolvedor](https://github.com/domgaga79)
